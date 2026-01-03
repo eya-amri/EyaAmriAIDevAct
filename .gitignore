@@ -1,0 +1,16 @@
+# Environnements Python
+myenv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+
+# Logs et outputs
+*.log
+outputs/
+
+data/
